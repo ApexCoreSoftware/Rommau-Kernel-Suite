@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://apexcoresoftware.github.io/Rommau-Kernel-Suite/sitemap.xml
