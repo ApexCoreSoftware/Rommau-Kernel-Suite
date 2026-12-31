@@ -1,0 +1,5 @@
+C:\RommauStudios\RommauReal\Dist\Rommau_Kernel_Pro_100\RommauPro.exe
+C:\RommauStudios\RommauReal\Dist\Rommau_Kernel_Pro_100\RommauPro.dll
+C:\RommauStudios\RommauReal\Dist\Rommau_Kernel_Pro_100\RommauPro.deps.json
+C:\RommauStudios\RommauReal\Dist\Rommau_Kernel_Pro_100\RommauPro.runtimeconfig.json
+C:\RommauStudios\RommauReal\Dist\Rommau_Kernel_Pro_100\RommauPro.pdb

@@ -1,0 +1,26 @@
+﻿[
+  {
+    "Id": "A0AA55D7",
+    "Timestamp": "2026-12-31 12:51:26",
+    "IssueDetected": "Error Windows ID 3221232495 (Service Control Manager)",
+    "ActionApplied": "Parche seguro en memory compression.exe",
+    "BeforeAfterResult": "Backup creado \u002B Optimizaci\u00F3n real 100% aplicada",
+    "Status": "APLICADO"
+  },
+  {
+    "Id": "8501F860",
+    "Timestamp": "2026-12-31 12:50:06",
+    "IssueDetected": "Error Windows ID 3221232495 (Service Control Manager)",
+    "ActionApplied": "Parche seguro en memory compression.exe",
+    "BeforeAfterResult": "Backup creado \u002B Optimizaci\u00F3n real 100% aplicada",
+    "Status": "APLICADO"
+  },
+  {
+    "Id": "D7AA3FAF",
+    "Timestamp": "2026-12-31 12:48:52",
+    "IssueDetected": "Error Windows ID 3221232495 (Service Control Manager)",
+    "ActionApplied": "Parche seguro en memory compression.exe",
+    "BeforeAfterResult": "Backup creado \u002B Optimizaci\u00F3n real 100% aplicada",
+    "Status": "APLICADO"
+  }
+]

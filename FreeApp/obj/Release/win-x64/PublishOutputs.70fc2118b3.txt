@@ -1,0 +1,5 @@
+C:\RommauStudios\RommauReal\Dist\Rommau_Kernel_Free_30\RommauFree.exe
+C:\RommauStudios\RommauReal\Dist\Rommau_Kernel_Free_30\RommauFree.dll
+C:\RommauStudios\RommauReal\Dist\Rommau_Kernel_Free_30\RommauFree.deps.json
+C:\RommauStudios\RommauReal\Dist\Rommau_Kernel_Free_30\RommauFree.runtimeconfig.json
+C:\RommauStudios\RommauReal\Dist\Rommau_Kernel_Free_30\RommauFree.pdb

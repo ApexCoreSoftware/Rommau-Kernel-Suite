@@ -1,0 +1,14 @@
+C:\RommauStudios\RommauReal\Bin\RommauFree.exe
+C:\RommauStudios\RommauReal\Bin\RommauFree.deps.json
+C:\RommauStudios\RommauReal\Bin\RommauFree.runtimeconfig.json
+C:\RommauStudios\RommauReal\Bin\RommauFree.dll
+C:\RommauStudios\RommauReal\Bin\RommauFree.pdb
+C:\RommauStudios\RommauReal\FreeApp\obj\Release\RommauFree.GeneratedMSBuildEditorConfig.editorconfig
+C:\RommauStudios\RommauReal\FreeApp\obj\Release\RommauFree.AssemblyInfoInputs.cache
+C:\RommauStudios\RommauReal\FreeApp\obj\Release\RommauFree.AssemblyInfo.cs
+C:\RommauStudios\RommauReal\FreeApp\obj\Release\RommauFree.csproj.CoreCompileInputs.cache
+C:\RommauStudios\RommauReal\FreeApp\obj\Release\RommauFree.dll
+C:\RommauStudios\RommauReal\FreeApp\obj\Release\refint\RommauFree.dll
+C:\RommauStudios\RommauReal\FreeApp\obj\Release\RommauFree.pdb
+C:\RommauStudios\RommauReal\FreeApp\obj\Release\RommauFree.genruntimeconfig.cache
+C:\RommauStudios\RommauReal\FreeApp\obj\Release\ref\RommauFree.dll

@@ -1,0 +1,14 @@
+C:\RommauStudios\RommauReal\Bin\RommauProDev.exe
+C:\RommauStudios\RommauReal\Bin\RommauProDev.deps.json
+C:\RommauStudios\RommauReal\Bin\RommauProDev.runtimeconfig.json
+C:\RommauStudios\RommauReal\Bin\RommauProDev.dll
+C:\RommauStudios\RommauReal\Bin\RommauProDev.pdb
+C:\RommauStudios\RommauReal\ProDevApp\obj\Release\RommauProDev.GeneratedMSBuildEditorConfig.editorconfig
+C:\RommauStudios\RommauReal\ProDevApp\obj\Release\RommauProDev.AssemblyInfoInputs.cache
+C:\RommauStudios\RommauReal\ProDevApp\obj\Release\RommauProDev.AssemblyInfo.cs
+C:\RommauStudios\RommauReal\ProDevApp\obj\Release\RommauProDev.csproj.CoreCompileInputs.cache
+C:\RommauStudios\RommauReal\ProDevApp\obj\Release\RommauProDev.dll
+C:\RommauStudios\RommauReal\ProDevApp\obj\Release\refint\RommauProDev.dll
+C:\RommauStudios\RommauReal\ProDevApp\obj\Release\RommauProDev.pdb
+C:\RommauStudios\RommauReal\ProDevApp\obj\Release\RommauProDev.genruntimeconfig.cache
+C:\RommauStudios\RommauReal\ProDevApp\obj\Release\ref\RommauProDev.dll

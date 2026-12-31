@@ -1,0 +1,7 @@
+ROMMAU STUDIOS - Assets de identidad visual
+
+Extrae la carpeta Assets dentro de C:\RommauStudios\RommauReal\
+Incluye 4 iconos ICO (256x256 con varios tamanos), 4 banners BMP 164x314 a 24 bits, 4 mini logos BMP 55x58 a 24 bits y logo_rs.png.
+
+Los graficos son una propuesta nueva inspirada en el emblema RS mostrado, no el archivo vectorial oficial original.
+Colores: FREE #00E1FF / #22E66E; PRO #FABE1E / #00E1FF; PRODEV #FA821E / #D04BFF; CREATOR #D04BFF / #FABE1E.

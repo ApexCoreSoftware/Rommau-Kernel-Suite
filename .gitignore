@@ -1,0 +1,8 @@
+Bin/admin_auth.dat
+Bin/licenses_db.json
+Bin/Backups/
+CreatorApp/
+Dist/Rommau_Architect_Studio/
+Installers/Output/Instalador_Rommau_Architect_Studio*
+Installers/Output/Rommau_Architect_Studio*
+*.lic
