@@ -4,132 +4,199 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Rommau Studios — Optimización y Diagnóstico Real</title>
-  <style>
-    :root { --bg: #08121A; --card: #0E1822; --cyan: #00E1FF; --green: #22E66E; --gold: #FABE1E; --amber: #FA821E; --text: #F5F8FC; --muted: #9BAFC3; }
-    * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', system-ui, sans-serif; }
-    body { background: radial-gradient(circle at top, #0E2434 0%, var(--bg) 65%); color: var(--text); min-height: 100vh; }
-    header { max-width: 1120px; margin: 0 auto; padding: 26px 24px; display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid rgba(0,225,255,0.2); }
-    .brand { display: flex; align-items: center; gap: 16px; }
-    .brand img { height: 54px; border-radius: 8px; }
-    .brand h1 { font-size: 1.5rem; color: var(--cyan); letter-spacing: 1px; }
-    .brand span { font-size: 0.85rem; color: var(--green); font-weight: 600; }
-    .hero { max-width: 1120px; margin: 0 auto; padding: 54px 24px 36px; text-align: center; }
-    .badge { display: inline-block; padding: 6px 16px; border-radius: 20px; border: 1px solid var(--green); color: var(--green); font-size: 0.85rem; font-weight: 700; margin-bottom: 18px; background: rgba(34,230,110,0.08); }
-    .hero h2 { font-size: 2.5rem; line-height: 1.2; margin-bottom: 16px; }
-    .hero p { max-width: 760px; margin: 0 auto 24px; color: var(--muted); font-size: 1.08rem; line-height: 1.6; }
-    .grid { max-width: 1120px; margin: 0 auto; padding: 16px 24px 68px; display: grid; grid-template-columns: repeat(auto-fit, minmax(310px, 1fr)); gap: 24px; }
-    .card { background: var(--card); border-radius: 16px; padding: 28px; border: 1.5px solid var(--cyan); box-shadow: 0 0 24px rgba(0,225,255,0.12); display: flex; flex-direction: column; justify-content: space-between; }
-    .card.pro { border-color: var(--gold); box-shadow: 0 0 24px rgba(250,190,30,0.14); }
-    .card.dev { border-color: var(--amber); box-shadow: 0 0 24px rgba(250,130,30,0.14); }
-    .card h3 { font-size: 1.35rem; margin-bottom: 6px; }
-    .tag { font-size: 0.85rem; font-weight: 700; margin-bottom: 16px; display: block; }
-    ul { list-style: none; margin-bottom: 24px; color: var(--muted); line-height: 1.75; font-size: 0.94rem; }
-    ul li::before { content: "✓ "; color: var(--green); font-weight: bold; }
-    .btn { display: block; text-align: center; padding: 12px 16px; border-radius: 10px; text-decoration: none; font-weight: 700; font-size: 0.93rem; transition: 0.2s; margin-top: 10px; }
-    .btn-cyan { background: var(--cyan); color: #060B10; }
-    .btn-gold { background: var(--gold); color: #060B10; }
-    .btn-amber { background: var(--amber); color: #060B10; }
-    .btn-outline { background: transparent; border: 1px solid rgba(255,255,255,0.25); color: var(--text); font-size: 0.85rem; }
-    .btn:hover { opacity: 0.92; transform: translateY(-2px); }
-    footer { text-align: center; padding: 30px 24px; border-top: 1px solid rgba(255,255,255,0.08); color: var(--muted); font-size: 0.9rem; }
-  </style>
+  <title>Rommau Studios — Centro Oficial de Optimización y Diagnóstico Real</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script src="demo.js" defer></script>
 </head>
-<!-- ==================== FIN PARTE 1 DE 2 ==================== -->
-<!-- ==================== PARTE 2 DE 2: index.html ==================== -->
 <body>
-  <header>
-    <div class="brand">
-      <img src="Bin/logo_rs.png" alt="Rommau Studios Logo" />
-      <div>
-        <h1>ROMMAU STUDIOS</h1>
-        <span>Optimización y Diagnóstico Real para Windows 10/11</span>
+  <nav>
+    <div class="nav-inner">
+      <a class="brand" href="#inicio">
+        <img src="Bin/logo_rs.png" alt="Logo RS" />
+        <div><strong>ROMMAU STUDIOS</strong><small>Optimización y Diagnóstico Real</small></div>
+      </a>
+      <div class="nav-links">
+        <a href="#inicio">Inicio</a>
+        <a href="#ediciones">Ediciones</a>
+        <a href="#demo">Demo en Vivo</a>
+        <a href="#descargas">Descargas</a>
+        <a href="#seguridad">Seguridad</a>
+        <a href="#architect">Architect Studio</a>
+        <a href="#clientes">Portal Clientes</a>
+        <a href="#soporte">Soporte</a>
       </div>
     </div>
-    <a class="btn btn-outline" id="btnAllReleases" href="#">Ver Todos los Lanzamientos</a>
-  </header>
+  </nav>
 
-  <section class="hero">
-    <span class="badge">● LECTURAS 100% REALES DE TU COMPUTADORA — CERO DATOS INVENTADOS</span>
-    <h2>Control total y fluidez real para tu PC y tus juegos</h2>
-    <p>Supervisa en tiempo real el uso auténtico de tu procesador, tarjeta gráfica, memoria RAM, latencia de red y energía. Libera memoria inactiva y da prioridad automática a la ventana o juego que estás utilizando, sin modificar archivos críticos de Windows ni afectar sistemas Anti-Cheat.</p>
+  <!-- 1. INICIO -->
+  <section id="inicio" class="container">
+    <div class="grid-2" style="align-items: center;">
+      <div>
+        <span class="badge">● LECTURAS 100% REALES — SIN PROMESAS FALSAS NI DATOS INVENTADOS</span>
+        <h1 style="font-size: 2.45rem; line-height: 1.2; margin-bottom: 16px;">Fluidez real y control transparente para tu PC y tus juegos</h1>
+        <p style="color: var(--muted); font-size: 1.05rem; margin-bottom: 24px;">Supervisa en tiempo real el uso auténtico de tu procesador, tarjeta gráfica, memoria RAM y latencia de red. Libera memoria inactiva y prioriza la ventana o juego activo sin modificar archivos protegidos de Windows.</p>
+        <div style="display: flex; gap: 12px; flex-wrap: wrap;">
+          <a class="btn btn-cyan" style="margin-top:0; padding: 13px 22px;" href="#ediciones">Ver Ediciones y Precios</a>
+          <a class="btn btn-outline" style="margin-top:0; padding: 13px 22px;" href="#demo">Probar Demo Interactiva</a>
+        </div>
+      </div>
+      <div>
+        <img src="web/hero-rommau.webp" alt="Rommau Studios Suite" style="width:100%; border-radius:16px; border:1.5px solid var(--cyan); box-shadow: 0 0 28px rgba(0,225,255,0.2);" />
+      </div>
+    </div>
   </section>
 
-  <section class="grid">
-    <!-- EDICION FREE 30% -->
-    <div class="card">
-      <div>
-        <h3 style="color: var(--cyan);">Edición Free (30%)</h3>
-        <span class="tag" style="color: var(--green);">GRATUITA — USO DIARIO Y MONITORIZACIÓN</span>
-        <ul>
-          <li>Muestra en tiempo real el uso auténtico de CPU, GPU/iGPU, RAM, Red, Energía y Temperatura (cuando tu equipo lo permite).</li>
-          <li>Comparativa visual Antes vs. Ahora con anillos circulares y gráficas en vivo.</li>
-          <li>Optimización suave al 30%: libera memoria RAM inactiva cada 12 segundos para mantener el sistema ágil.</li>
-          <li>Encendido manual con un clic, inicio opcional con Windows y minimizado en la bandeja del reloj.</li>
-          <li>100% seguro para juegos competitivos: opera sin modificar archivos protegidos de Windows.</li>
-        </ul>
+  <!-- 2. DEMO INTERACTIVA EN VIVO -->
+  <section id="demo" class="container" style="padding-top: 20px;">
+    <h2 class="section-title">Demo Interactiva en Vivo</h2>
+    <p class="section-sub">Explora el funcionamiento de los mosaicos de supervisión antes de instalar nada. <strong>Nota:</strong> Los valores mostrados aquí son una simulación ilustrativa; el programa instalado lee únicamente sensores físicos reales de tu equipo.</p>
+    <div class="demo-box">
+      <div class="demo-bar">
+        <span id="demoStatus" style="color: var(--cyan); font-weight: 700;">● EN ESPERA — Pulsa el botón para probar la interfaz interactiva</span>
+        <button id="btnDemoToggle" class="btn btn-green" style="margin-top:0; width:auto; padding: 10px 20px;" onclick="toggleDemo()">ENCENDER SIMULACIÓN EN VIVO</button>
       </div>
-      <div>
-        <a class="btn btn-cyan" id="dlFreeExe" href="#">Descargar Instalador Free (Multi-Idioma)</a>
-        <a class="btn btn-outline" id="dlFreeZip" href="#">Descargar Versión Portable (.ZIP)</a>
+      <div class="grid-3" style="grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px;">
+        <div class="card"><small style="color:var(--cyan); font-weight:700;">PROCESADOR (CPU)</small><div class="metric-val" id="mCpu">16.4%</div><small style="color:var(--muted);">Prioridad activa en ventana</small></div>
+        <div class="card purple"><small style="color:var(--purple); font-weight:700;">GRÁFICOS (GPU / iGPU)</small><div class="metric-val" id="mGpu">22.1%</div><small style="color:var(--muted);">Carga gráfica en tiempo real</small></div>
+        <div class="card"><small style="color:var(--green); font-weight:700;">MEMORIA RAM</small><div class="metric-val" id="mRam">41% (+480 MB)</div><small style="color:var(--muted);">Memoria inactiva liberada</small></div>
+        <div class="card pro"><small style="color:var(--gold); font-weight:700;">RED Y ENERGÍA</small><div class="metric-val" id="mNet">21 ms</div><small style="color:var(--muted);">Conectado a corriente AC</small></div>
       </div>
     </div>
-
-    <!-- EDICION PRO 100% -->
-    <div class="card pro">
-      <div>
-        <h3 style="color: var(--gold);">Edición Pro (100%)</h3>
-        <span class="tag" style="color: var(--gold);">MÁXIMA POTENCIA AUTOMÁTICA — GAMING Y TRABAJO</span>
-        <ul>
-          <li>Incluye todas las funciones de la edición Free desbloqueadas al 100% de capacidad.</li>
-          <li>Auto-encendido inmediato al abrir el programa o al prender la computadora, sin tener que tocar nada.</li>
-          <li>Prioridad alta automática para el juego o aplicación que tienes abierta en pantalla.</li>
-          <li>Limpieza rápida de memoria RAM inactiva cada 4 segundos para evitar tirones y caídas de FPS.</li>
-          <li>Aislamiento inteligente de tareas secundarias para dejar libres los núcleos principales de tu procesador.</li>
-          <li>Activación permanente con tu correo electrónico (se registra una única vez).</li>
-        </ul>
+  </section>
+<!-- ==================== FIN PARTE 1 DE 2 ==================== -->
+<!-- ==================== PARTE 2 DE 2: index.html ==================== -->
+  <!-- 3. EDICIONES Y PAGOS (ARS + USD) -->
+  <section id="ediciones" class="container">
+    <h2 class="section-title">Ediciones Disponibles</h2>
+    <p class="section-sub">Elige la edición que mejor se adapte a tu uso. Las ediciones de pago pueden adquirirse en <strong>Pesos Argentinos (ARS)</strong> mediante Mercado Pago o en <strong>Dólares (USD)</strong> para todo el mundo.</p>
+    <div class="grid-3">
+      <div class="card">
+        <div>
+          <img src="web/kernel-free.webp" alt="Kernel Free" style="width:100%; border-radius:10px; margin-bottom:14px;" />
+          <h3 style="color:var(--cyan);">Kernel Free (30%)</h3>
+          <small style="color:var(--green); font-weight:700;">GRATUITA — SUPERVISIÓN Y USO DIARIO</small>
+          <ul class="check">
+            <li>Lectura auténtica de CPU, GPU/iGPU, RAM, Red, Energía y Temperatura disponible.</li>
+            <li>Comparativa visual Antes vs. Ahora en tiempo real.</li>
+            <li>Liberación suave de memoria RAM inactiva cada 12 segundos.</li>
+            <li>Compatible con juegos competitivos sin tocar archivos protegidos.</li>
+          </ul>
+        </div>
+        <div>
+          <a class="btn btn-cyan" id="dlFreeExe" href="#">Descargar Free Multi-Idioma (.EXE)</a>
+          <a class="btn btn-outline" id="dlFreeZip" href="#">Descargar Portable (.ZIP)</a>
+        </div>
       </div>
-      <div>
-        <a class="btn btn-gold" id="dlProExe" href="#">Descargar Instalador Pro 100% (Multi-Idioma)</a>
-        <a class="btn btn-outline" id="dlProZip" href="#">Descargar Versión Portable (.ZIP)</a>
+
+      <div class="card pro">
+        <div>
+          <img src="web/kernel-pro.webp" alt="Kernel Pro" style="width:100%; border-radius:10px; margin-bottom:14px;" />
+          <h3 style="color:var(--gold);">Kernel Pro (100%)</h3>
+          <small style="color:var(--gold); font-weight:700;">MÁXIMA FLUIDEZ AUTOMÁTICA — GAMING Y TRABAJO</small>
+          <ul class="check">
+            <li>Todo lo de Free desbloqueado al 100% de capacidad.</li>
+            <li>Auto-encendido inmediato al abrir el programa o iniciar Windows.</li>
+            <li>Prioridad alta automática en el juego o programa abierto en pantalla.</li>
+            <li>Limpieza rápida de memoria inactiva cada 4 segundos y aislamiento de tareas secundarias.</li>
+            <li>Activación permanente con tu correo electrónico (una sola vez).</li>
+          </ul>
+        </div>
+        <div>
+          <a class="btn btn-gold" href="https://mercadopago.com.ar" target="_blank">Comprar Pro — Pesos (ARS)</a>
+          <a class="btn btn-cyan" href="https://gumroad.com" target="_blank">Buy Pro — Dollars (USD)</a>
+        </div>
+      </div>
+
+      <div class="card dev">
+        <div>
+          <img src="web/kernel-pro-developer.webp" alt="Kernel Pro Developer" style="width:100%; border-radius:10px; margin-bottom:14px;" />
+          <h3 style="color:var(--amber);">Kernel Pro / Developer (100%)</h3>
+          <small style="color:var(--amber); font-weight:700;">CONTROL VARIABLE + GUÍA DE SEGURIDAD</small>
+          <ul class="check">
+            <li>Toda la capacidad al 100% de Pro con controles manuales avanzados.</li>
+            <li>Selector de exigencia variable: Estándar, Agresivo o Ilimitado (bajo tu responsabilidad).</li>
+            <li>Detector inteligente que evalúa si tu equipo va sobrado o tiene límites.</li>
+            <li>Guía interactiva integrada sobre qué ajustar y qué protege Windows.</li>
+          </ul>
+        </div>
+        <div>
+          <a class="btn btn-amber" href="https://mercadopago.com.ar" target="_blank">Comprar Pro/Dev — Pesos (ARS)</a>
+          <a class="btn btn-cyan" href="https://gumroad.com" target="_blank">Buy Pro/Dev — Dollars (USD)</a>
+        </div>
       </div>
     </div>
+  </section>
 
-    <!-- EDICION PRO / DEVELOPER 100% -->
-    <div class="card dev">
+  <!-- 4. CENTRO DE SEGURIDAD, COMPATIBILIDAD Y DESCARGAS -->
+  <section id="seguridad" class="container">
+    <div id="descargas" class="grid-2" style="align-items:center;">
       <div>
-        <h3 style="color: var(--amber);">Edición Pro / Developer (100%)</h3>
-        <span class="tag" style="color: var(--amber);">CONTROL VARIABLE + GUÍA DE SEGURIDAD</span>
-        <ul>
-          <li>Incluye toda la potencia al 100% de la edición Pro con controles manuales avanzados.</li>
-          <li>Selector de exigencia variable: Estándar, Agresivo o Ilimitado (bajo tu propia responsabilidad).</li>
-          <li>Opción manual para forzar prioridad alta en el proceso activo.</li>
-          <li>Detector inteligente de equipo: evalúa tu RAM, disco y corriente para avisarte si tu PC va sobrada o tiene límites.</li>
-          <li>Guía interactiva integrada que explica qué puedes ajustar con seguridad y qué protege el sistema.</li>
+        <img src="web/descargas-seguridad.webp" alt="Seguridad y Transparencia" style="width:100%; border-radius:16px; border:1.5px solid var(--green);" />
+      </div>
+      <div>
+        <h2 class="section-title">Centro de Seguridad, Transparencia y Compatibilidad</h2>
+        <p style="color:var(--muted); margin-bottom:16px;">Creemos en el software honesto y verificable. No prometemos aumentos mágicos de FPS sin pruebas ni ocultamos cómo funciona nuestra herramienta:</p>
+        <ul class="check">
+          <li><strong>Qué ajusta:</strong> Libera memoria inactiva (Working Set) y eleva temporalmente la prioridad de la ventana activa.</li>
+          <li><strong>Qué NUNCA modifica:</strong> No altera archivos del sistema, no toca el Registro crítico de Windows ni interfiere con sistemas Anti-Cheat.</li>
+          <li><strong>Compatibilidad:</strong> Windows 10 y Windows 11 (arquitectura de 64 bits). Si un sensor térmico está bloqueado por el fabricante, el programa informa "No disponible" sin inventar cifras.</li>
+          <li><strong>Aviso al descargar:</strong> Si el navegador muestra "No se descarga habitualmente", pulsa <em>Conservar -> Mostrar más -> Conservar de todos modos</em>, o usa la versión <strong>Portable (.ZIP)</strong>.</li>
+        </ul>
+        <a class="btn btn-outline" id="btnReleases" href="#" target="_blank">Ver Centro de Lanzamientos y Versiones (v1.0.0)</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. ARCHITECT STUDIO -->
+  <section id="architect" class="container">
+    <div class="grid-2" style="align-items:center;">
+      <div>
+        <span class="badge" style="border-color:var(--purple); color:var(--purple);">HERRAMIENTA DE DIAGNÓSTICO Y AUDITORÍA</span>
+        <h2 class="section-title">Architect Studio</h2>
+        <p style="color:var(--muted); margin-bottom:16px;">La consola de ingeniería de Rommau Studios diseñada para diagnóstico forense comprobable, copias de seguridad antes de cada intervención, reversión en un clic e informes técnicos anónimos.</p>
+        <ul class="check">
+          <li>Correlación de eventos reales de Windows con el servicio implicado (sin culpar procesos inocentes).</li>
+          <li>Flujo verificable: Simulación -> Copia de seguridad -> Aplicación -> Verificación antes/después -> Reversión.</li>
+          <li>Exportación de diagnósticos profesionales ocultando los datos privados del equipo.</li>
         </ul>
       </div>
       <div>
-        <a class="btn btn-amber" id="dlDevExe" href="#">Descargar Instalador Pro/Dev (Multi-Idioma)</a>
-        <a class="btn btn-outline" id="dlDevZip" href="#">Descargar Versión Portable (.ZIP)</a>
+        <img src="web/architect-studio.webp" alt="Architect Studio" style="width:100%; border-radius:16px; border:1.5px solid var(--purple);" />
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. PORTAL DE CLIENTES Y SOPORTE -->
+  <section id="clientes" class="container">
+    <div id="soporte" class="grid-2">
+      <div class="card pro">
+        <div>
+          <h3 style="color:var(--gold);">Portal de Clientes</h3>
+          <p style="color:var(--muted); font-size:0.92rem; margin-top:8px;">Ingresa el correo electrónico con el que realizaste tu compra en Pesos (ARS) o Dólares (USD) para acceder a tus descargas oficiales.</p>
+          <input class="field" type="email" id="clientEmail" placeholder="tu-correo@ejemplo.com" />
+          <button class="btn btn-gold" onclick="checkClientPortal()">Consultar Licencia y Descargas</button>
+          <div id="portalResult"></div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div>
+          <h3 style="color:var(--cyan);">Academia Rommau y Soporte</h3>
+          <p style="color:var(--muted); font-size:0.92rem; margin-top:8px;">¿Necesitas ayuda con la instalación, quieres reportar un fallo o sugerir una nueva función para próximas versiones?</p>
+          <ul class="check">
+            <li>Guía de instalación multi-idioma (Español, Inglés, Portugués, Francés, Alemán e Italiano).</li>
+            <li>Envío directo de comprobantes de pago a <strong>rommaustudios@outlook.com</strong> para activación inmediata.</li>
+            <li>Canal abierto para reportar incidencias y votar mejoras de la comunidad.</li>
+          </ul>
+        </div>
+        <a class="btn btn-cyan" href="https://github.com" target="_blank">Abrir Soporte y Sugerencias</a>
       </div>
     </div>
   </section>
 
   <footer>
-    © 2026 Rommau Studios — ApexCore Software. Todos los derechos reservados. | Compatible con Windows 10/11 (64 bits).
+    © 2026 Rommau Studios — ApexCore Software. Todos los derechos reservados. | Pagos disponibles en Pesos Argentinos (ARS) y Dólares (USD).
   </footer>
-
-  <script>
-    const base = ["https://github","com","ApexCoreSoftware","Rommau-Kernel-Suite","releases"].join("/").replace("github/com","github.com");
-    const v1 = base + "/download/v1.0.0/";
-    document.getElementById("btnAllReleases").href = base;
-    document.getElementById("dlFreeExe").href = v1 + "Instalador_Rommau_Free_30_MultiLang.exe";
-    document.getElementById("dlFreeZip").href = v1 + "Rommau_Kernel_Free_30_Portable.zip";
-    document.getElementById("dlProExe").href  = v1 + "Instalador_Rommau_Pro_100_MultiLang.exe";
-    document.getElementById("dlProZip").href  = v1 + "Rommau_Kernel_Pro_100_Portable.zip";
-    document.getElementById("dlDevExe").href  = v1 + "Instalador_Rommau_ProDev_100_MultiLang.exe";
-    document.getElementById("dlDevZip").href  = v1 + "Rommau_Kernel_ProDev_100_Portable.zip";
-  </script>
 </body>
 </html>
 <!-- ==================== FIN PARTE 2 DE 2 ==================== -->
