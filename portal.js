@@ -1,4 +1,4 @@
-async function consultarLicenciaCliente() {
+﻿async function consultarLicenciaCliente() {
   const input = document.getElementById('clientEmail');
   const box = document.getElementById('portalResult');
   if (!input || !box) return;
@@ -13,7 +13,7 @@ async function consultarLicenciaCliente() {
   box.innerHTML = '<span style="color:#00d2ff;">Consultando estado de licencia...</span>';
 
   try {
-    const url = 'https://githubusercontent.com' + Date.now();
+    const url = 'licenses_db.json?t=' + Date.now();
     const res = await fetch(url);
     const lista = await res.json();
     const lic = lista.find(c => (c.Correo || '').toLowerCase() === email && (c.Estado || '').toUpperCase() === 'ACTIVO');
