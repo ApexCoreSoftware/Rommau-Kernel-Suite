@@ -1,1 +1,191 @@
-﻿<!DOCTYPE html><html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Rommau Studios — En Mantenimiento</title><style>body{margin:0;background:#080a0f;color:#f1f5f9;font-family:Segoe UI,sans-serif;display:flex;align-items:center;justify-content:center;min-height:100vh;text-align:center;padding:24px}.box{max-width:520px;background:#111622;border:1px solid #1e293b;border-radius:16px;padding:36px}h1{font-size:1.6rem;margin:12px 0;color:#00d2ff}p{color:#94a3b8;line-height:1.6}</style></head><body><div class="box"><img src="Bin/logo_rs.png" width="56" alt="Rommau Studios"><h1>Sitio en Mantenimiento</h1><p>Estamos actualizando nuestros paquetes e instaladores oficiales para ofrecerte la mejor experiencia.<br><br>Volveremos a estar en línea muy pronto.<br>Soporte directo: <strong>rommauestudios@outlook.com</strong></p></div></body></html>
+﻿<!-- ==================== PARTE 1 DE 2: index.html ==================== -->
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rommau Studios — Centro Oficial de Optimización y Diagnóstico Real</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script src="demo.js" defer></script>
+<meta name="google-site-verification" content="Ub5HNmvCWpvuKcnve_7Q2aGxLiVMaRI4dw6AWq37Zas" />
+  <link rel="canonical" href="https://rommaustudios.com" />
+  <link rel="icon" type="image/png" href="Bin/logo_rs.png" />
+</head>
+<body>
+  <nav>
+    <div class="nav-inner">
+      <a class="brand" href="#inicio">
+        <img src="Bin/logo_rs.png" alt="Logo RS" />
+        <div><strong>ROMMAU STUDIOS</strong><small>Optimización y Diagnóstico Real</small></div>
+      </a>
+      <div class="nav-links">
+        <a href="#inicio">Inicio</a>
+        <a href="#ediciones">Ediciones</a>
+        <a href="#demo">Demo en Vivo</a>
+        <a href="#ediciones">Descargas</a>
+        <a href="#seguridad">Seguridad</a>
+        <a href="#architect">Architect Studio</a>
+        <a href="#clientes">Portal Clientes</a>
+        <a href="#noticias">Noticias</a> <a href="#soporte">Soporte</a><a href="https://apexcoresoftware.github.io/ApexCoreEngine/" target="_blank" style="color:var(--gold);">ApexCore &amp; PowerCAD ↗</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- 1. INICIO -->
+  <section id="inicio" class="container">
+    <div class="grid-2" style="align-items: center;">
+      <div>
+        <span class="badge">● LECTURAS 100% REALES — SIN PROMESAS FALSAS NI DATOS INVENTADOS</span>
+        <h1 style="font-size: 2.45rem; line-height: 1.2; margin-bottom: 16px;">Fluidez real y control transparente para tu PC y tus juegos</h1>
+        <p style="color: var(--muted); font-size: 1.05rem; margin-bottom: 24px;">Supervisa en tiempo real el uso auténtico de tu procesador, tarjeta gráfica, memoria RAM y latencia de red. Libera memoria inactiva y prioriza la ventana o juego activo sin modificar archivos protegidos de Windows.</p>
+        <div style="display: flex; gap: 12px; flex-wrap: wrap;">
+          <a class="btn btn-cyan" style="margin-top:0; padding: 13px 22px;" href="#ediciones">Ver Ediciones y Precios</a>
+          <a class="btn btn-outline" style="margin-top:0; padding: 13px 22px;" href="#demo">Probar Demo Interactiva</a>
+        </div>
+      </div>
+      <div>
+        <img src="web/hero-rommau.webp" alt="Rommau Studios Suite" style="width:100%; border-radius:16px; border:1.5px solid var(--cyan); box-shadow: 0 0 28px rgba(0,225,255,0.2);" />
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. DEMO INTERACTIVA EN VIVO -->
+  <section id="demo" class="container" style="padding-top: 20px;">
+    <h2 class="section-title">Demo Interactiva en Vivo</h2>
+    <p class="section-sub">Explora el funcionamiento de los mosaicos de supervisión antes de instalar nada. <strong>Nota:</strong> Los valores mostrados aquí son una simulación ilustrativa; el programa instalado lee únicamente sensores físicos reales de tu equipo.</p>
+    <div class="demo-box">
+      <div class="demo-bar">
+        <span id="demoStatus" style="color: var(--cyan); font-weight: 700;">● EN ESPERA — Pulsa el botón para probar la interfaz interactiva</span>
+        <button id="btnDemoToggle" class="btn btn-green" style="margin-top:0; width:auto; padding: 10px 20px;" onclick="toggleDemo()">ENCENDER SIMULACIÓN EN VIVO</button>
+      </div>
+      <div class="grid-3" style="grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px;">
+        <div class="card"><small style="color:var(--cyan); font-weight:700;">PROCESADOR (CPU)</small><div class="metric-val" id="mCpu">16.4%</div><small style="color:var(--muted);">Prioridad activa en ventana</small></div>
+        <div class="card purple"><small style="color:var(--purple); font-weight:700;">GRÁFICOS (GPU / iGPU)</small><div class="metric-val" id="mGpu">22.1%</div><small style="color:var(--muted);">Carga gráfica en tiempo real</small></div>
+        <div class="card"><small style="color:var(--green); font-weight:700;">MEMORIA RAM</small><div class="metric-val" id="mRam">41% (+480 MB)</div><small style="color:var(--muted);">Memoria inactiva liberada</small></div>
+        <div class="card pro"><small style="color:var(--gold); font-weight:700;">RED Y ENERGÍA</small><div class="metric-val" id="mNet">21 ms</div><small style="color:var(--muted);">Conectado a corriente AC</small></div>
+      </div>
+    </div>
+  </section>
+<!-- ==================== FIN PARTE 1 DE 2 ==================== -->
+<!-- ==================== PARTE 2 DE 2: index.html ==================== -->
+  <section id="ediciones" class="container">
+    <h2 class="section-title">Ediciones Disponibles</h2>
+    <p class="section-sub">Adquiere tu licencia vitalicia en Pesos Argentinos (ARS) o Dólares (USD), o descarga la versión gratuita.</p>
+    <div class="grid-3">
+      <div class="card">
+        <div>
+          <img src="web/kernel-free.webp" alt="Kernel Free" style="width:100%; border-radius:10px; margin-bottom:14px;" />
+          <h3 style="color:var(--cyan);">Kernel Free (30%)</h3>
+          <small style="color:var(--green); font-weight:700;">GRATUITA — SUPERVISIÓN DIARIA</small>
+          <ul class="check">
+            <li>Lectura real de CPU, GPU, RAM, Red y Energía.</li>
+            <li>Limpieza suave de RAM inactiva cada 12s.</li>
+            <li>Compatible sin tocar archivos protegidos.</li>
+          </ul>
+        </div>
+        <div>
+          <a class="btn btn-cyan" href="https://github.com">Descargar Free (.EXE)</a>
+          <a class="btn btn-outline" href="https://github.com">Descargar Portable (.ZIP)</a>
+        </div>
+      </div>
+
+      <div class="card pro">
+        <div>
+          <img src="web/kernel-pro.webp" alt="Kernel Pro" style="width:100%; border-radius:10px; margin-bottom:14px;" />
+          <h3 style="color:var(--gold);">Kernel Pro (100%)</h3>
+          <small style="color:var(--gold); font-weight:700;">FLUIDEZ AUTOMÁTICA — GAMING Y TRABAJO</small>
+          <ul class="check">
+            <li>Auto-encendido y prioridad alta en ventana activa.</li>
+            <li>Purga rápida de memoria inactiva cada 4s.</li>
+            <li>Activación vitalicia vinculada a tu correo.</li>
+          </ul>
+        </div>
+        <div>
+          <a class="btn btn-gold" href="https://mpago.la/23iZjSb" target="_blank">Pagos ARS — Pausado Temporalmente</a>
+          <a class="btn btn-cyan" href="https://apexcore12.gumroad.com/l/gsfqla?wanted=true" target="_blank">Buy Pro 100% — $9.99 USD</a>
+        </div>
+      </div>
+
+      <div class="card dev">
+        <div>
+          <img src="web/kernel-pro-developer.webp" alt="Kernel Pro Developer" style="width:100%; border-radius:10px; margin-bottom:14px;" />
+          <h3 style="color:var(--amber);">Kernel Pro / Developer</h3>
+          <small style="color:var(--amber); font-weight:700;">CONTROL VARIABLE + GUÍA TÉCNICA</small>
+          <ul class="check">
+            <li>Perfiles manuales: Estándar, Agresivo o Ilimitado.</li>
+            <li>Detector inteligente de carga y margen térmico.</li>
+            <li>Guía interactiva integrada de seguridad.</li>
+          </ul>
+        </div>
+        <div>
+          <a class="btn btn-amber" href="https://mpago.la/2N3Rezo" target="_blank">Pagos ARS — Pausado Temporalmente</a>
+          <a class="btn btn-cyan" href="https://apexcore12.gumroad.com/l/ktbuwl?wanted=true" target="_blank">Buy Pro/Dev 100% — $14.99 USD</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="seguridad" class="container">
+    <div id="descargas" class="grid-2" style="align-items:center;">
+      <div><img src="web/descargas-seguridad.webp" alt="Seguridad" style="width:100%; border-radius:16px; border:1.5px solid var(--green);" /></div>
+      <div>
+        <h2 class="section-title">Seguridad, Alcance e Integridad SHA-256</h2>
+        <p style="color:var(--muted); margin-bottom:14px;">Software transparente y reversible: <i>Rommau Kernel</i> opera offline mediante APIs estándar sin recolectar datos personales ni tocar el Registro de Windows (ajustes como TdrDelay corresponden solo a <i>ApexCore / PowerCAD</i>).</p>
+        <div style="padding:14px;background:#0f131c;border:1px solid #1e293b;border-radius:10px;font-family:monospace;font-size:11px;color:#cbd5e1;overflow-x:auto;">
+          <div>RommauFree.exe: 1267992A3C12DD1DEB9B9E10D8DD4394E613B42090EF5094407B3396C5713752</div>
+          <div>RommauPro.exe: 2038DBCDB59BC96A9957117C3C300CA612A6AE71BA58FD6308154C58A90938F2</div>
+          <div>RommauProDev.exe: 0272753E5D75B606593FFA3E8C354689662D060FC0E7CABFE61FC630810EA5FC</div>
+          <div>RommauCreator.exe: 9166F8B48DB7A879B0C6032C2AF489D7AEB06153FE32D9F54FE7300C8E1C143C</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="architect" class="container">
+    <div class="grid-2" style="align-items:center;">
+      <div>
+        <span class="badge" style="border-color:var(--purple); color:var(--purple);">DIAGNÓSTICO Y AUDITORÍA</span>
+        <h2 class="section-title">Architect Studio</h2>
+        <p style="color:var(--muted);">Consola forense con respaldo previo, verificación antes/después, reversión en un clic e informes anónimos.</p>
+      </div>
+      <div><img src="web/architect-studio.webp" alt="Architect Studio" style="width:100%; border-radius:16px; border:1.5px solid var(--purple);" /></div>
+    </div>
+  </section>
+
+  <section id="clientes" class="container">
+    <div id="soporte" class="grid-2">
+      <div class="card pro">
+        <div>
+          <h3 style="color:var(--gold);">Portal de Clientes</h3>
+          <p style="color:var(--muted); font-size:0.92rem; margin-top:8px;">Ingresa tu correo de compra para verificar tu licencia activa y consultar tu código de activación:</p>
+          <input class="field" type="email" id="clientEmail" placeholder="tu-correo@ejemplo.com" />
+          <button type="button" class="btn btn-gold" onclick="consultarLicenciaCliente()">Verificar Licencia y Código</button>
+          <div id="portalResult"></div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div>
+          <h3 style="color:var(--cyan);">Academia Rommau y Soporte</h3>
+          <p style="color:var(--muted); font-size:0.92rem; margin-top:8px;">Envía tu comprobante de pago a <strong>rommauestudios@outlook.com</strong> o reporta incidencias en nuestro canal técnico.</p>
+        </div>
+        <a class="btn btn-cyan" href="https://github.com" target="_blank">Abrir Soporte e Incidencias</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="noticias" class="container">
+    <h2 class="section-title">Noticias y Hoja de Ruta 2027</h2>
+    <div class="grid-2">
+      <div class="card"><small style="color:var(--green);font-weight:700;">EN DESARROLLO</small><h3>Kernel Server &amp; Multi-Client</h3><p style="color:var(--muted);">Agente nativo 24/7 para Windows/Linux con Watchdog (&lt;1s) y control remoto Android.</p></div>
+      <div class="card dev"><small style="color:var(--amber);font-weight:700;">PRÓXIMAMENTE</small><h3>Kernel 32-Bits, ARM64 &amp; LocalIA</h3><p style="color:var(--muted);">Soporte para equipos legacy x86, notebooks ARM64 y gestión de VRAM para IA local.</p></div>
+    </div>
+  </section>
+
+  <footer>
+    <p><strong style="color:var(--text);">Rommau Studios</strong> (Rommau Studio / Rommau Estudios) — Titular exclusivo de <strong>Kernel</strong> y <strong>ApexCore / PowerCAD</strong>. Protegido por Ley 11.723.</p>
+    <p>Soporte oficial: <a href="mailto:rommauestudios@outlook.com" style="color:var(--green);font-weight:700;">rommauestudios@outlook.com</a></p>
+  </footer>
+  <script src="portal.js"></script>
+</body>
+</html>
