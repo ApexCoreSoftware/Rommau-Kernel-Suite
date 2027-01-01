@@ -26,5 +26,12 @@
     "Edicion": "PRO",
     "Estado": "ACTIVO",
     "CodigoActivacion": "RMU-PRO-8825"
+  },
+  {
+    "Nombre": "Cliente Gumroad",
+    "Correo": "jokensiodemrd@gmail.com",
+    "Edicion": "PRO",
+    "Estado": "ACTIVO",
+    "CodigoActivacion": "RMU-PRO-4935"
   }
 ]
