@@ -1,4 +1,4 @@
-﻿[
+[
   {
     "Nombre": "Mauricio (Fundador)",
     "Correo": "architect@rommaustudios.com",
@@ -19,5 +19,12 @@
     "Edicion": "PRO-DEV",
     "Estado": "ACTIVO",
     "CodigoActivacion": "RMU-DEV-2027-MASTER"
+  },
+  {
+    "Nombre": "Venta Automatica 24/7",
+    "Correo": "venta.automatica@rommaustudios.com",
+    "Edicion": "PRO",
+    "Estado": "ACTIVO",
+    "CodigoActivacion": "RMU-PRO-8825"
   }
 ]
