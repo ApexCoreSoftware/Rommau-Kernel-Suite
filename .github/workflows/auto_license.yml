@@ -1,0 +1,24 @@
+name: Auto-License Rommau Studios
+on:
+  repository_dispatch:
+    types: [activate_license]
+
+jobs:
+  activate:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - name: Agregar correo a activations.json
+        run: |
+          EMAIL="${{ github.event.client_payload.email }}"
+          echo "Activando correo: $EMAIL"
+          if [ -n "$EMAIL" ]; then
+            python3 -c "import json, os; p='licenses.json'; data=json.load(open(p)) -f os.path.exists(p) else []; email=os.environ['EMAIL'].strip().lower(); data.append(email) if email not in data else None; json.dump(data, open(p, 'w'), indent=2)"
+            git config user.name "Rommau Bot"
+            git config user.email "rommauestudios@outlook.com"
+            git add licenses.json
+            git commit -m "Auto-licencia: $EMAIL" || exit 0
+            git push
+          fi
