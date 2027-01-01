@@ -3,75 +3,86 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Descarga Oficial y Activación — Rommau Studios</title>
+  <title>Activar y Descargar — Rommau Studios</title>
   <link rel="stylesheet" href="styles.css" />
   <link rel="icon" type="image/png" href="Bin/logo_rs.png" />
 </head>
 <body style="display:flex;align-items:center;justify-content:center;min-height:100vh;padding:20px;">
-  <div class="card pro" style="max-width:540px;width:100%;padding:32px;text-align:center;">
-    <img src="Bin/logo_rs.png" alt="Rommau Studios" style="width:54px;margin:0 auto 12px;" />
-    <span class="badge" style="color:var(--green);">ENTREGA AUTOMÁTICA 24/7</span>
-    <h1 style="font-size:1.65rem;margin:10px 0;">Descarga tu Edición Oficial</h1>
-    <p style="color:var(--muted);font-size:0.95rem;margin-bottom:20px;">
-      Ingresa el correo electrónico con el que completaste tu pago en <strong>Mercado Pago</strong> o <strong>Gumroad</strong> para habilitar tu instalador y ver tu código de activación.
+  <div class="card pro" style="max-width:540px;width:100%;padding:30px;text-align:center;">
+    <img src="Bin/logo_rs.png" alt="Rommau Studios" style="width:52px;margin:0 auto 10px;" />
+    <h1 style="font-size:1.55rem;margin:8px 0;">Activa tu Compra y Descarga</h1>
+    <p style="color:var(--muted);font-size:0.92rem;margin-bottom:18px;">
+      Ingresa el <strong>correo donde quieres vincular tu licencia</strong> y el <strong>Número de Operación</strong> de tu comprobante de Mercado Pago:
     </p>
 
-    <input class="field" type="email" id="dlEmailInput" placeholder="tu-correo-de-compra@ejemplo.com" style="text-align:center;font-size:15px;" />
-    <button type="button" class="btn btn-green" style="width:100%;font-size:15px;padding:13px;" onclick="validarYEntregar()">
-      Verificar Compra y Habilitar Descarga
+    <input class="field" type="email" id="claimEmail" placeholder="tu-correo@ejemplo.com" style="margin-bottom:10px;" />
+    <input class="field" type="text" id="claimOpId" placeholder="N° de operación de Mercado Pago (ej. 138945123456)" style="margin-bottom:14px;" />
+    <button type="button" class="btn btn-green" style="width:100%;font-size:15px;padding:13px;" onclick="activarYDescargar()">
+      Verificar Pago y Descargar Ahora
     </button>
 
-    <div id="dlResultBox" style="display:none;margin-top:18px;padding:16px;border-radius:10px;background:#0b0d12;text-align:left;"></div>
-
-    <div style="margin-top:22px;padding-top:16px;border-top:1px solid #1e293b;font-size:12.5px;color:var(--muted);">
-      <div><strong>Actualizaciones Vitalicia Incluidas:</strong> Tu licencia incluye futuras actualizaciones sin costo adicional.</div>
-      <div style="margin-top:10px;"><a href="index.html" style="color:var(--cyan);text-decoration:none;">← Volver al inicio de Rommau Studios</a></div>
-    </div>
+    <div id="dlBox" style="display:none;margin-top:18px;padding:16px;border-radius:10px;background:#0b0d12;text-align:left;"></div>
+    <div style="margin-top:18px;"><a href="index.html" style="color:var(--cyan);font-size:13px;text-decoration:none;">← Volver a Rommau Studios</a></div>
   </div>
 
   <script>
-    async function validarYEntregar() {
-      const input = document.getElementById('dlEmailInput');
-      const box = document.getElementById('dlResultBox');
-      const email = (input.value || '').trim().toLowerCase();
-      if (!email.includes('@')) { alert('Ingresa un correo electrónico válido.'); return; }
+    const WORKER = 'https://rommau-auto-lic' + '.mauricio38091.workers.dev';
+    const GH_REL = 'https://github' + '.com/ApexCoreSoftware/Rommau-Kernel-Suite/releases/download/v1.0.0/';
+
+    function mostrarDescarga(nombre, edicion, codigo) {
+      const box = document.getElementById('dlBox');
+      const esDev = (edicion || '').toUpperCase().includes('DEV');
+      const exe = esDev ? 'Instalador_Rommau_ProDev_100_MultiLang.exe' : 'Instalador_Rommau_Pro_100_MultiLang.exe';
+      const zip = esDev ? 'Rommau_Kernel_ProDev_100_Portable.zip' : 'Rommau_Kernel_Pro_100_Portable.zip';
+      box.style.display = 'block';
+      box.style.border = '1px solid #00e68a';
+      box.innerHTML = `
+        <div style="color:#00e68a;font-weight:700;margin-bottom:6px;">✔ Licencia Activada — ${nombre} (${edicion})</div>
+        <div style="background:#121620;padding:10px;border-radius:8px;font-family:monospace;color:#00d2ff;margin-bottom:12px;">Código: <strong>${codigo}</strong></div>
+        <a href="${GH_REL + exe}" class="btn btn-green" style="display:block;text-align:center;margin-bottom:8px;">⬇ Descargar Instalador ${edicion} (.EXE)</a>
+        <a href="${GH_REL + zip}" class="btn btn-outline" style="display:block;text-align:center;margin-top:0;">⬇ Descargar Portable (.ZIP)</a>`;
+    }
+
+    async function activarYDescargar() {
+      const email = document.getElementById('claimEmail').value.trim().toLowerCase();
+      const opId = document.getElementById('claimOpId').value.trim();
+      const box = document.getElementById('dlBox');
+      if (!email.includes('@')) { alert('Ingresa un correo válido.'); return; }
 
       box.style.display = 'block';
       box.style.border = '1px solid #00d2ff';
-      box.innerHTML = '<span style="color:#00d2ff;">Consultando pago en la nube (aguarda unos segundos)...</span>';
+      box.innerHTML = '<span style="color:#00d2ff;">Verificando pago y licencia...</span>';
 
       try {
-        const res = await fetch('licenses_db.json?t=' + Date.now());
-        const lista = await res.json();
-        const lic = lista.find(c => (c.Correo || '').toLowerCase() === email && (c.Estado || '').toUpperCase() === 'ACTIVO');
+        const dbRes = await fetch('licenses_db.json?t=' + Date.now());
+        const lista = await dbRes.json();
+        const ya = lista.find(c => (c.Correo || '').toLowerCase() === email && (c.Estado || '').toUpperCase() === 'ACTIVO');
+        if (ya) { mostrarDescarga(ya.Nombre, ya.Edicion, ya.CodigoActivacion); return; }
 
-        if (lic) {
-          const esDev = (lic.Edicion || '').toUpperCase().includes('DEV');
-          const exeName = esDev ? 'Instalador_Rommau_ProDev_100_MultiLang.exe' : 'Instalador_Rommau_Pro_100_MultiLang.exe';
-          const zipName = esDev ? 'Rommau_Kernel_ProDev_100_Portable.zip' : 'Rommau_Kernel_Pro_100_Portable.zip';
-          const ghRelease = 'https://github.com';
+        if (!opId) {
+          box.style.border = '1px solid #facc15';
+          box.innerHTML = '<span style="color:#facc15;">Ingresa el <strong>Número de Operación</strong> que figura en tu comprobante de Mercado Pago para activar tu licencia al instante.</span>';
+          return;
+        }
 
-          box.style.border = '1px solid #00e68a';
-          box.innerHTML = `
-            <div style="color:#00e68a;font-weight:700;font-size:15px;margin-bottom:6px;">✔ Pago Verificado — ${lic.Nombre} (${lic.Edicion})</div>
-            <div style="background:#121620;padding:10px 12px;border-radius:8px;border:1px solid #1e293b;font-family:monospace;color:#00d2ff;margin-bottom:14px;">
-              Código de Activación: <strong>${lic.CodigoActivacion}</strong>
-            </div>
-            <a href="${ghRelease + exeName}" class="btn btn-green" style="display:block;text-align:center;margin-bottom:8px;">⬇ Descargar Instalador ${lic.Edicion} (.EXE)</a>
-            <a href="${ghRelease + zipName}" class="btn btn-outline" style="display:block;text-align:center;margin-top:0;">⬇ Descargar Versión Portable (.ZIP)</a>
-          `;
+        const res = await fetch(WORKER, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ manualClaim: true, email, operationId: opId })
+        });
+        const data = await res.json();
+        if (data.ok) {
+          mostrarDescarga(data.nombre, data.edicion, data.codigo);
         } else {
           box.style.border = '1px solid #f87171';
-          box.innerHTML = `
-            <div style="color:#f87171;font-weight:700;margin-bottom:4px;">✖ Pago aún no reflejado para ${email}</div>
-            <div style="color:#94a3b8;font-size:13px;">Si acabas de pagar en Mercado Pago, espera 30 segundos y pulsa nuevamente <strong>Verificar Compra</strong>. Soporte: <strong>rommauestudios@outlook.com</strong></div>
-          `;
+          box.innerHTML = `<span style="color:#f87171;">✖ ${data.msg || 'No se pudo verificar el número de operación.'}</span>`;
         }
       } catch (e) {
-        box.style.border = '1px solid #facc15';
-        box.innerHTML = '<span style="color:#facc15;">Error de conexión. Intenta nuevamente en unos segundos.</span>';
+        box.style.border = '1px solid #f87171';
+        box.innerHTML = '<span style="color:#f87171;">Error de conexión. Intenta nuevamente.</span>';
       }
     }
   </script>
 </body>
 </html>
+
