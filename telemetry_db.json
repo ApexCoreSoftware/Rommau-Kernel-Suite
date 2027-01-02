@@ -1,0 +1,13 @@
+[
+  {
+    "Fecha": "2027-01-02 05:39",
+    "Edicion": "PRO-DEV-100",
+    "Version": "1.0.2",
+    "PlacaMadre": "ASUSTeK COMPUTER INC. M1502QA",
+    "CPU": "AMD Ryzen 7 5800HS with Radeon Graphics",
+    "GPU_Dedicada": "Solo Grafica Integrada (iGPU)",
+    "iGPU": "AMD Radeon(TM) Graphics",
+    "RAM": "15 GB",
+    "EstadoDrivers": "Drivers Graficos y PCI OK (100%)"
+  }
+]
