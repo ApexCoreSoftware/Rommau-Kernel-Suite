@@ -200,6 +200,14 @@
     "Detalle": "Could not load file or assembly 'LibreHardwareMonitorLib, Version=0.9.6.0, Culture=neutral, PublicKeyToken=null'. El sistema no puede encontrar el archivo especificado."
   },
   {
+    "Fecha": "2027-01-02 05:40",
+    "Edicion": "PRO-DEV-100",
+    "Version": "1.0.2",
+    "Equipo": "MAURI-INVESTIGA",
+    "Error": "FileNotFoundException",
+    "Detalle": "Could not load file or assembly 'LibreHardwareMonitorLib, Version=0.9.6.0, Culture=neutral, PublicKeyToken=null'. El sistema no puede encontrar el archivo especificado."
+  },
+  {
     "Fecha": "2027-01-02 05:39",
     "Edicion": "PRO-DEV-100",
     "Version": "1.0.2",
